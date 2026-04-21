@@ -1,0 +1,21 @@
+// Exercise 2: Vehicle, Car, Bike
+
+class Vehicle {
+    void move() {
+        System.out.println("Vehicle is moving");
+    }
+}
+
+class Car extends Vehicle {
+    @Override
+    void move() {
+        System.out.println("Car is driving");
+    }
+}
+
+class Bike extends Vehicle {
+    @Override
+    void move() {
+        System.out.println("Bike is riding");
+    }
+}
